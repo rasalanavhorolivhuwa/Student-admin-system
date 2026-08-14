@@ -1,0 +1,15 @@
+com\mycompany\studentadministration\model\StudentModule.class
+com\mycompany\studentadministration\ui\MainJFrame$2.class
+com\mycompany\studentadministration\model\Login.class
+com\mycompany\studentadministration\ui\MainJFrame$3.class
+com\mycompany\studentadministration\dao\LoginDao.class
+com\mycompany\studentadministration\StudentAdministration.class
+com\mycompany\studentadministration\dao\ModuleDao.class
+com\mycompany\studentadministration\dao\StudentModuleDao.class
+com\mycompany\studentadministration\database\Config.class
+com\mycompany\studentadministration\dao\StudentDao.class
+com\mycompany\studentadministration\model\Module.class
+com\mycompany\studentadministration\ui\LoginFrame.class
+com\mycompany\studentadministration\ui\MainJFrame.class
+com\mycompany\studentadministration\ui\MainJFrame$1.class
+com\mycompany\studentadministration\model\Student.class
